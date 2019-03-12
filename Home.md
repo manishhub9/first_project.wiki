@@ -1,1 +1,1 @@
-First preview of my web page. ![First preview](https://imgur.com/2zRTbHI)
+First preview of my web page. ![First preview](first_project/static_cdn/static_root/first_preview.png)
